@@ -1,0 +1,13 @@
+{
+  "name": "tax-form-annotation-engine",
+  "version": "1.0.0",
+  "description": "Engine to annotate and fill US Tax Forms",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "jsonpath-plus": "^10.0.0",
+    "pdf-lib": "^1.17.1"
+  }
+}

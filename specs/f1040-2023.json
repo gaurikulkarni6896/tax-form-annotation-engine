@@ -1,0 +1,22 @@
+{
+  "formId": "IRS-1040-2023",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "fields": [
+        {
+          "id": "f1_01",
+          "dataPath": "$.taxpayer.personalInfo.firstName",
+          "rect": { "x": 60, "y": 692 },
+          "format": { "type": "text", "fontSize": 10 }
+        },
+        {
+          "id": "f1_02",
+          "dataPath": "$.taxpayer.personalInfo.lastName",
+          "rect": { "x": 305, "y": 692 },
+          "format": { "type": "text", "fontSize": 10 }
+        }
+      ]
+    }
+  ]
+}
